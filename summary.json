@@ -1,0 +1,72 @@
+{
+  "project": "Weald demo: 132 kV UGC, Point A to Point B",
+  "routes": [
+    {
+      "rank": 1,
+      "length_m": 13151,
+      "cost": 68369,
+      "crossings": 11,
+      "red": 4,
+      "amber": 11,
+      "rag": "RED"
+    },
+    {
+      "rank": 2,
+      "length_m": 13813,
+      "cost": 74451,
+      "crossings": 17,
+      "red": 4,
+      "amber": 24,
+      "rag": "RED"
+    },
+    {
+      "rank": 3,
+      "length_m": 11306,
+      "cost": 77223,
+      "crossings": 20,
+      "red": 3,
+      "amber": 18,
+      "rag": "RED"
+    }
+  ],
+  "layers": {
+    "sssi": {
+      "status": "ok",
+      "features": 4
+    },
+    "ancient_woodland": {
+      "status": "ok",
+      "features": 378
+    },
+    "flood_zone_3": {
+      "status": "ok",
+      "features": 4176
+    },
+    "buildings": {
+      "status": "ok",
+      "features": 9271
+    },
+    "roads": {
+      "status": "ok",
+      "features": 1967
+    },
+    "railways": {
+      "status": "unavailable",
+      "features": 0
+    },
+    "waterways": {
+      "status": "ok",
+      "features": 466
+    },
+    "power_lines": {
+      "status": "unavailable",
+      "features": 0
+    }
+  },
+  "outputs": [
+    "routes.dxf",
+    "rag-report.xlsx",
+    "rag-report.pdf",
+    "overview.png"
+  ]
+}
